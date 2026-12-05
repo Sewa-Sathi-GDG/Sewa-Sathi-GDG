@@ -1,0 +1,139 @@
+[
+ {
+  "id": 1,
+  "name": "Citizenship by Descent (General Case)",
+  "conditions": "Father or mother is a Nepali citizen; applicant has reached 16 years of age",
+  "documents": [
+   "Schedule-1 application form (certified with photo by ward office)",
+   "father's and mother's citizenship certificates (if unavailable, citizenship certificate of a relative within three generations plus relationship certificate may be used)",
+   "applicant's birth registration certificate",
+   "educational qualification certificate",
+   "two recent passport-sized photos (2.5×3 cm, showing both ears, non-red background)",
+   "verification by parent or a person with matching citizenship (if unavailable, verification by brother or close relative within three generations plus relationship certificate)",
+   "for married women: husband's citizenship certificate, marriage registration certificate, citizenship certificate of a family member from the maternal side"
+  ],
+  "time": "Same day if documents are complete",
+  "fees": "Postage stamp of 10 rupees",
+  "notes": "Original documents must be presented; if documents are insufficient, a local police verification report (Sarjamin) may be required",
+  "source_url": ""
+ },
+ {
+  "id": 2,
+  "name": "Citizenship by Descent (Born to Nepali Mother, Father Unknown)",
+  "conditions": "Born in Nepal to a Nepali mother, father cannot be identified, applicant has reached 16 years of age",
+  "documents": [
+   "Self-declaration by applicant (Schedule-4a) and self-declaration by mother (Schedule-4b)",
+   "applicant's original birth registration certificate",
+   "educational qualification certificate",
+   "relationship certificate with photo of mother and child",
+   "for those who have migrated: migration registration certificate and land ownership deed/electricity/water bill"
+  ],
+  "time": "Same day if documents are complete",
+  "fees": "Postage stamp of 10 rupees",
+  "notes": "Mother must personally appear for verification",
+  "source_url": ""
+ },
+ {
+  "id": 3,
+  "name": "Citizenship by Descent (Special Provisions for Descendants of Persons with Citizenship by Birth)",
+  "conditions": "Both parents are Nepali citizens by birth",
+  "documents": [
+   "Application form",
+   "birth registration certificate",
+   "both parents' citizenship certificates",
+   "recommendation from local level confirming relationship and birthplace",
+   "educational qualification certificate (if available)"
+  ],
+  "time": "Same day if documents are complete",
+  "fees": "Postage stamp of 10 rupees",
+  "notes": "If documents are missing, a local investigation report and verification by at least two local citizens may be used as substitutes",
+  "source_url": ""
+ },
+ {
+  "id": 4,
+  "name": "Naturalized Citizenship by Marriage (Foreign Woman Married to Nepali Man)",
+  "conditions": "Foreign woman married to a Nepali citizen",
+  "documents": [
+   "Online recommendation from relevant ward office showing marital relationship (Schedule-7)",
+   "marriage registration certificate",
+   "husband's Nepali citizenship certificate",
+   "certificate of renunciation of foreign citizenship (or proof of ongoing renunciation proceedings)",
+   "birth registration certificate or birth proof from country of origin",
+   "applicant's and parents' national ID/voter ID",
+   "passport and valid visa used when entering Nepal (if applicable)",
+   "citizenship certificate of person providing verification (husband, father-in-law, mother-in-law, brother-in-law)",
+   "original relationship certificate with the verifying person"
+  ],
+  "time": "Same day if documents are complete",
+  "fees": "Postage stamp of 10 rupees",
+  "notes": "A police field verification report may be required",
+  "source_url": ""
+ },
+ {
+  "id": 5,
+  "name": "Birth Registration (Within Nepal)",
+  "conditions": "Birth occurring within Nepal",
+  "documents": [
+   "Application form",
+   "copy of Nepali citizenship certificate of infant's mother or father",
+   "if born in hospital, copy of hospital birth certificate",
+   "if born at home, proof of first vaccination"
+  ],
+  "time": "Same day (maximum 3 days if police verification report is required)",
+  "fees": "Free if registered within 35 days of birth; 10 rupees penalty if exceeded (late registration fee of 300 rupees in some cases)",
+  "notes": "Registration should be completed within 35 days of birth; health facilities are gradually implementing electronic birth reporting system",
+  "source_url": ""
+ },
+ {
+  "id": 6,
+  "name": "Death Registration (Within Nepal)",
+  "conditions": "Death occurring within Nepal",
+  "documents": [
+   "Deceased's citizenship certificate (if available) or copy of birth certificate",
+   "information form signed by informant",
+   "copy of informant's citizenship certificate",
+   "if deceased is foreign national: passports of informant and deceased, visa, proof of residence, recommendation from relevant diplomatic mission",
+   "if death occurred in health facility: death report or certificate from that facility"
+  ],
+  "time": "Same day if documents are complete",
+  "fees": "Not available in our data - confirm at the office",
+  "notes": "Informant may be parent, spouse, son or daughter; if none available, another family member aged 18 or above may act as informant",
+  "source_url": ""
+ },
+ {
+  "id": 7,
+  "name": "Birth Registration (Nepali Embassy/Consulate Abroad)",
+  "conditions": "Birth of child abroad to Nepali parents",
+  "documents": [
+   "Copy of father's or mother's citizenship certificate",
+   "copy of father's or mother's passport",
+   "copy of informant's citizenship certificate and passport",
+   "birth certificate issued by local health facility plus maternity child book",
+   "birth registration certificate issued by local government (with authentication and English translation)",
+   "child's residence card copy",
+   "parents' marriage registration certificate copy",
+   "online or paper birth information form"
+  ],
+  "time": "Same day",
+  "fees": "Free within 35 days of birth; overdue fees vary by embassy (e.g., Paris Embassy 25 euros, Tokyo Embassy 4000 yen)",
+  "notes": "Procedures and fees vary by embassy location",
+  "source_url": ""
+ },
+ {
+  "id": 8,
+  "name": "Death Registration (Nepali Embassy/Consulate Abroad)",
+  "conditions": "Death of Nepali citizen abroad",
+  "documents": [
+   "Copy of deceased's citizenship certificate or passport",
+   "copy of deceased's visa in country of death",
+   "copy of informant's citizenship certificate or passport",
+   "death certificate issued by local authorities",
+   "completed death information form",
+   "original documents must be presented in person"
+  ],
+  "time": "Same day",
+  "fees": "Free within 35 days; overdue fees vary by embassy (e.g., Canberra Embassy 40 Australian dollars)",
+  "notes": "Informant must be family member aged 18 or above (parent, spouse, child, etc.)",
+  "source_url": ""
+ }
+]
