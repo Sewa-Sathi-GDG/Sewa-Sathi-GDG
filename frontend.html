@@ -185,7 +185,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <!-- Small Theme Changing Box below Language -->
         <button id="theme-toggle" type="button" onclick="toggleTheme()" aria-label="थिम परिवर्तन गर्नुहोस्" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron transition-colors shadow-sm">
           <span id="theme-icon" class="material-symbols-outlined text-saffron" style="font-size: 16px;" aria-hidden="true">light_mode</span>
-          <span id="theme-label" class="font-nepali text-label-sm">थिम: उज्यालो</span>
+          <span id="theme-label" class="font-nepali text-label-sm">उज्यालो</span>
         </button>
       </div>
     </header>
@@ -259,14 +259,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         heading.classList.remove('text-light-primary');
         heading.classList.add('text-light-on-primary');
         icon.textContent = 'dark_mode';
-        label.textContent = 'थिम: गाढा';
+        label.textContent = 'कालो';
       } else {
         body.classList.remove('bg-light-primary', 'text-light-on-primary');
         body.classList.add('bg-light-surface', 'text-light-on-surface');
         heading.classList.remove('text-light-on-primary');
         heading.classList.add('text-light-primary');
         icon.textContent = 'light_mode';
-        label.textContent = 'थिम: उज्यालो';
+        label.textContent = 'उज्यालो';
       }
     }
   </script>
